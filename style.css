@@ -1,0 +1,654 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+    background:url('ha.jpeg');
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+/* HEADER */
+
+header{
+background:#d7c0eb;
+padding:15px 40px;
+position:sticky;
+top:0;
+z-index:1000;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-size:60px;
+color:white;
+margin:0;
+}
+
+nav{
+display:flex;
+justify-content:flex-end;
+align-items:center;
+gap:25px;
+margin-top:10px;
+padding-right:30px;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+background:#bdbdbd;
+padding:10px 22px;
+border-radius:30px;
+font-size:14px;
+font-weight:600;
+transition:0.4s;
+}
+
+
+nav a:hover{
+transform:translateY(-5px);
+background:#9e9e9e;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url('kotak.jpeg') center center/cover no-repeat;
+position:relative;
+display:flex;
+align-items:center;
+}
+
+.hero::after{
+
+    content:'';
+
+    position:absolute;
+
+    bottom:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:90%;
+
+    height:15px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d7c0eb,
+        #ffffff,
+        #d7c0eb,
+        transparent
+    );
+
+    box-shadow:
+    0 0 15px #d7c0eb,
+    0 0 30px #d7c0eb,
+    0 0 45px #d7c0eb;
+
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(255,255,255,.3);
+}
+
+
+.hero-content{
+position:relative;
+z-index:2;
+padding-left:10px;
+max-width:700px;
+}
+
+.hero-text{
+max-width:600px;
+animation:slideRight 2s;
+}
+
+.hero-text h2{
+font-size:60px;
+}
+
+.hero-text h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.quote{
+font-size:28px;
+font-style:italic;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#d7c0eb;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+box-shadow:5px 5px black;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* ANIMASI */
+
+@keyframes slideRight{
+
+from{
+opacity:0;
+transform:translateX(-150px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.judul{
+text-align:center;
+font-size:50px;
+margin-bottom:50px;
+color:#6d4c9f;
+position:relative;
+font-weight:700;
+text-shadow:0 2px 8px rgba(215,192,235,.5);
+}
+
+.judul::after{
+content:'';
+display:block;
+width:120px;
+height:4px;
+background:#d7c0eb;
+margin:12px auto;
+border-radius:20px;
+}
+
+/* Glow Effect */
+
+.pendidikan-card,
+.hobi-card,
+.card,
+.skill{
+transition:0.4s;
+}
+
+.pendidikan-card:hover,
+.hobi-card:hover,
+.card:hover{
+box-shadow:
+0 0 15px rgba(215,192,235,.7),
+0 0 30px rgba(215,192,235,.4);
+
+transform:translateY(-8px);
+}
+
+.skill:hover{
+box-shadow:
+0 0 10px rgba(215,192,235,.7);
+
+transform:scale(1.05);
+}
+
+/* TENTANG */
+
+.tentang-container{
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.foto-tentang{
+
+    width:250px;
+
+    border-radius:25px;
+
+    border:4px solid #d7c0eb;
+
+    padding:5px;
+
+    background:white;
+
+    animation:floating 3s ease-in-out infinite;
+
+    box-shadow:
+    0 0 20px rgba(215,192,235,.8),
+    0 0 40px rgba(215,192,235,.5);
+
+}
+
+.foto-tentang:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:
+    0 0 25px rgba(215,192,235,1),
+    0 0 50px rgba(215,192,235,.8),
+    0 0 75px rgba(215,192,235,.6);
+
+}
+
+@keyframes floating{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.data p{
+font-size:25px;
+margin:10px 0;
+}
+
+.deskripsi{
+margin-top:40px;
+}
+
+.deskripsi p{
+font-size:22px;
+line-height:1.8;
+}
+
+/* PENDIDIKAN */
+
+.pendidikan-card{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.pendidikan-card:hover{
+    transform:translateY(-8px);
+}
+
+.logo-kampus{
+    width:80px;
+    margin-bottom:20px;
+}
+
+.pendidikan-card h3{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.pendidikan-card h4{
+    color:#651fff;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.tahun{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.kampus-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#9b59b6;
+    color:black;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:30px;
+    transition:.4s;
+}
+
+.kampus-btn:hover{
+    transform:scale(1.05);
+}
+
+.matkul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.matkul span{
+    background:#d7c0eb;
+    padding:10px 18px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* KEAHLIAN BARU */
+
+.skill-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.skill-box{
+    width:450px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.skill-box h3{
+    text-align:center;
+    margin-bottom:25px;
+    color:#6d4c9f;
+    font-size:30px;
+}
+
+.skill-card{
+    background:linear-gradient(
+    135deg,
+    #efe4ff,
+    #d7c0eb
+    );
+
+    padding:15px 20px;
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    font-size:18px;
+    font-weight:600;
+
+    transition:.4s;
+    cursor:pointer;
+}
+
+.skill-card:hover{
+
+    transform:
+    translateY(-6px)
+    scale(1.03);
+
+    box-shadow:
+    0 0 15px rgba(215,192,235,.8),
+    0 0 30px rgba(215,192,235,.4);
+
+}
+
+/* HOBI */
+
+.hobi-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+.hobi-card{
+    width:420px;
+
+    background:rgba(255,255,255,0.1);
+
+    border:3px solid #d7c0eb;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+
+.hobi-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 15px rgba(215,192,235,.8),
+    0 0 30px rgba(215,192,235,.4);
+}
+
+.hobi-card img{
+    width:100px;
+    height:100px;
+    object-fit:contain;
+
+    margin-bottom:15px;
+}
+.hobi-card h3{
+    color:#6d4c9f;
+    font-size:22px;
+    margin-top:10px;
+}
+/* KONTAK */
+
+.kontak-text{
+    text-align:center;
+    font-size:18px;
+    color:#555;
+    margin-bottom:40px;
+}
+
+.kontak-container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+
+    width:320px;
+
+    background:rgba(255,255,255,0.15);
+
+    border:3px solid #d7c0eb;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    backdrop-filter:blur(5px);
+
+}
+
+.card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 15px rgba(215,192,235,.8),
+    0 0 30px rgba(215,192,235,.4);
+
+}
+
+.card h3{
+    color:#6d4c9f;
+    margin-bottom:15px;
+}
+
+.card img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.card button{
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#d7c0eb;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+    transform:scale(1.05);
+}
+
+.email{
+    text-align:center;
+    margin-top:40px;
+}
+
+.email a{
+
+    text-decoration:none;
+
+    color:black;
+
+    background:#d7c0eb;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.email a:hover{
+
+    box-shadow:
+    0 0 15px rgba(215,192,235,.8);
+
+}
+
+
+/* CLOSING */
+
+.closing{
+
+    text-align:center;
+
+    margin-top:80px;
+
+}
+
+.line{
+
+    width:250px;
+
+    height:3px;
+
+    background:#d7c0eb;
+
+    margin:25px auto;
+
+    border-radius:20px;
+
+}
+
+.closing h3{
+
+    color:#6d4c9f;
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+}
+
+.quote-closing{
+
+    font-size:20px;
+
+    font-style:italic;
+
+    color:#555;
+
+    margin-bottom:25px;
+
+}
+
+.closing h4{
+
+    font-size:24px;
+
+    color:#333;
+
+    margin-bottom:10px;
+
+}
+
+.closing span{
+
+    color:#777;
+
+    font-size:16px;
+
+}
